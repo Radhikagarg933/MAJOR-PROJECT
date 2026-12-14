@@ -1,0 +1,9 @@
+C:\Users\radhi\Downloads\wlasl-sign-language-recognition-main\wlasl-sign-language-recognition-main\predict_video.py:4: SyntaxWarning: "\c" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\c"? A raw string is also an option.
+  python predict_video.py --video path\to\clip.mp4
+Traceback (most recent call last):
+  File "C:\Users\radhi\Downloads\wlasl-sign-language-recognition-main\wlasl-sign-language-recognition-main\predict_video.py", line 210, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\radhi\Downloads\wlasl-sign-language-recognition-main\wlasl-sign-language-recognition-main\predict_video.py", line 146, in main
+    raise FileNotFoundError(f"Video not found: {video}")
+FileNotFoundError: Video not found: C:\Users\radhi\Downloads\wlasl-sign-language-recognition-main\wlasl-sign-language-recognition-main\test_video.mp4
